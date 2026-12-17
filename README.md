@@ -24,7 +24,9 @@ My recent contributions to vLLM Ascend include Mooncake layerwise
 KV cache support for DeepSeek and GLM models, distributed KV cache
 pooling, and low-precision MoE execution.
 
-[View my merged pull requests ↗](https://github.com/vllm-project/vllm-ascend/pulls?q=is%3Apr+author%3AEric-dot+is%3Amerged)
+In [Mooncake #6438](https://github.com/kvcache-ai/Mooncake/pull/6438), I fixed a race that could evict the last readable replica from a local SSD while a read lease was still active.
+
+View my merged pull requests on [vLLM Ascend ↗](https://github.com/vllm-project/vllm-ascend/pulls?q=is%3Apr+author%3AEric-dot+is%3Amerged) and [Mooncake ↗](https://github.com/kvcache-ai/Mooncake/pulls?q=is%3Apr+author%3AEric-dot+is%3Amerged).
 
 ---
 
